@@ -1,0 +1,22 @@
+{
+  "name": "barber",
+  "version": "1.0.0",
+  "description": "barber",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js"
+  },
+  "author": "devlab",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ejs": "^5.0.1",
+    "express": "^5.2.1",
+    "mongodb": "^7.1.1",
+    "mongoose": "^9.3.3",
+    "nodemon": "^3.1.14"
+  },
+  "devDependencies": {
+    "prettier": "3.8.1"
+  }
+}
